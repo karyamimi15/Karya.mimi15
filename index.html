@@ -336,25 +336,39 @@
 .arrow {
     color: white;
 }
-        /* Membuat deskripsi selalu turun di bawah judul & ukuran huruf lebih kecil */
+/* Membuat ikon di kiri dan deskripsi rapat tepat di bawah judul */
+.link-content {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 14px !important;
+}
+
 .link-text {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    gap: 2px !important;
+    margin: 0 !important;
 }
 
 .link-text strong {
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1.3;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    margin: 0 !important;
 }
 
 .link-description {
-    display: block;
-    font-size: 12px;
-    font-weight: 400;
-    opacity: 0.9;
-    line-height: 1.35;
+    display: block !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    opacity: 0.9 !important;
+    line-height: 1.3 !important;
+    margin-top: 2px !important;
+    padding: 0 !important;
+}
 }
         /* FOOTER */
 
