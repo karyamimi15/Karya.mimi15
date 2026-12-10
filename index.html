@@ -283,86 +283,45 @@
             text-transform: uppercase;
         }
 
-        /* MAIN BUTTONS */
+      /* MAIN BUTTONS */
 
-        .link {
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
+.link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
 
-            width: 100%;
-            min-height: 60px;
-            margin-top: 12px;
-            padding: 14px 17px;
+    width: 100%;
+    min-height: 60px;
+    margin-top: 12px;
+    padding: 14px 17px;
 
-            border: 1px solid rgba(113,54,168,0.1);
-            border-radius: 17px;
+    border: none;
+    border-radius: 17px;
 
-            background: #ffe4e6;
-            color:#ffffff;
+    /* Warna gradasi seragam untuk semua kotak */
+    background: linear-gradient(135deg, #62289e 0%, #d43f97 100%);
+    color: #ffffff; /* Tulisan utama jadi putih jelas */
 
-            text-decoration: none;
-            text-align: left;
+    text-decoration: none;
+    text-align: left;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 15px rgba(113, 54, 168, 0.2);
+}
 
-            box-shadow: 0 5px 18px rgba(50,20,70,0.06);
-            transition: transform 0.25s ease,
-                        box-shadow 0.25s ease,
-                        background 0.25s ease;
-        }
+/* Efek saat kursor diarahkan ke kotak */
+.link:hover {
+    background: linear-gradient(135deg, #4e1d82 0%, #b82d7f 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(113, 54, 168, 0.35);
+}
 
-        .link:hover {
-            transform: translateY(-3px);
-            background: #faf5ff;
-            box-shadow: 0 10px 25px rgba(113,54,168,0.14);
-            border-color: rgba(113,54,168,0.25);
-        }
-
-        .link:focus-visible,
-        .socials a:focus-visible {
-            outline: 3px solid #e94cae;
-            outline-offset: 4px;
-        }
-
-        .link-content {
-            display: flex;
-            align-items: center;
-            gap: 13px;
-        }
-
-        .link-icon {
-            width: 38px;
-            height: 38px;
-            flex-shrink: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            border-radius: 12px;
-            background: #f2e9fb;
-            color: var(--purple);
-            font-size: 17px;
-        }
-
-        .link-text {
-            font-size: 13px;
-            font-weight: 600;
-        }
-
-        .link-description {
-            display: block;
-            margin-top: 2px;
-            color: #9a8da3;
-            font-size: 10px;
-            font-weight: 400;
-        }
-
-        .arrow {
-            color: #ad9ab9;
-            font-size: 20px;
-            flex-shrink: 0;
-        }
+/* Efek berubah warna saat kotak di-klik */
+.link:active {
+    background: linear-gradient(135deg, #3b1366 0%, #941f64 100%);
+    transform: scale(0.98);
+}
 
         /* FEATURED AI BUTTON */
 
